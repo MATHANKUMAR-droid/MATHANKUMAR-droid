@@ -22,7 +22,7 @@
 
 ### Who I Am
 
-I'm a final-year AI & Data Science student who builds things rather than just studies them.
+I'm a M.Tech Data Science student who builds things rather than just studies them.
 
 My focus is the space where language models meet real engineering — retrieval systems, conversational AI, and data pipelines that go from raw input to reliable output. I care about projects that have a use case, not just a README.
 
